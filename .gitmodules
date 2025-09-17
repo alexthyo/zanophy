@@ -1,0 +1,9 @@
+[submodule "zanophy.github.io"]
+	path = zanophy.github.io
+	url = https://github.com/alexthyo/zanophy.github.io
+[submodule "contactme"]
+	path = contactme
+	url = https://github.com/alexthyo/contactme
+[submodule "thankyou"]
+	path = thankyou
+	url = https://github.com/alexthyo/thankyou
